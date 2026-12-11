@@ -22,7 +22,8 @@ This GitHub is where I publish the web side of that work: websites, small apps a
 | [The Organic Way](https://aishahmed.com/work/the-organic-way/) | Real brand: brand strategy, creative direction and a bilingual online store |
 | [Tamra](https://aishahmed.com/work/tamra/) | Concept project: packaging, listing images and a bilingual product page |
 | [Focus Week](https://aishahmed.com/work/focus-week/) | Concept project: a free, printable bilingual planner |
-| [aishahmed.com](https://github.com/aisha-ahmd/My-Portfolio) | My portfolio site: HTML, CSS and JavaScript with GSAP, hosted on GitHub Pages |
+| [So_long](https://aishahmed.com/work/so-long/) | A 2D game I built solo in C at 42 Abu Dhabi: Yoyo the astronaut collects every star and escapes |
+| [aishahmed.com](https://aishahmed.com) | My portfolio site: hand-built in HTML, CSS and JavaScript with GSAP, light and dark mode |
 
 ## Tools I work with
 `Figma` · `Photoshop` · `Illustrator` · `HTML` · `CSS` · `JavaScript` · `Shopify` · `WordPress` · `C` · `Git` · `AI image & writing tools`
